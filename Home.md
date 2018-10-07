@@ -56,3 +56,4 @@
 
 ## Ressourcen 
 - Lehrreiche Dokumentationen etc. kommen hier hin.
+- colab.research.google.com -> Zum Testen und zur Veranschaulichung mit Jupyter-Notebooks arbeiten (gibt auch GPUs)
