@@ -9,7 +9,8 @@
   - wir arbeiten mit Tensorflow 1.10 stable (noch ohne GPU)
 - Keras
   - High-Level API für Tensorflow 
-  - wird überall empfohlen, da Tensorflow einen Irrgarten an APIs bietet
+  - wird überall empfohlen, da Tensorflow einen Irrgarten an erweiternden APIs bietet
+  - ansonsten die normalen TF-APIs verwenden
 - PyQt
   - (oder wxPython)
   - zum Erstellen der GUI
