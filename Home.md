@@ -25,11 +25,8 @@
 ### GUI Prototyp erstellen (auch fürs Pflichtenheft)
 - Julian
 
-### Daten zum Trainieren des Modells erstellen
-- https://supervise.ly/
-  - Damit soll man künstliche Datensätze für sein Modell erzeugen können. Kann man sich mal näher anschauen.
-  - Würde einem das manuelle Anlegen ersparen.
-  - Auch das Trainieren von neuronalen Netzen ist möglich (braucht aber einen Linux PC mit CUDA).
+### Daten zum Trainieren des Modells erstellen/beschaffen
+- Einen der vielen vorgefertigten Datensätze im Internet verwenden.
 
 ### Daten für das Modell richtig formatieren
 - Was man bekommt ist nicht unbedingt das was das Modell verlangt.
