@@ -16,7 +16,7 @@
   - zum Erstellen der GUI
 - Git
   - schreibt eure IDE-Ordner wie .idea in die .gitignore
-  - jeder soll seinen eigenen dev-branch verwenden
+  - für die Features je einen eigenen branch anlegen
 
 ## TODO
 
