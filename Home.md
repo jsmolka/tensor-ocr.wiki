@@ -1,22 +1,21 @@
 # tensor-ocr
 
-## Eingesetzte Technologien
+## Used Technologies
 - Python Interpreter
-  - v3.6 64-Bit (v3.7 noch nicht mit tensorflow einsetzbar)
-  - Alle verwendeten Abhängigkeiten müssten wir (wie bei pip) in eine requirements.txt schreiben.
+  - v3.6 64-Bit (v3.7 is not compatible with tensoflow)
+  - All dependecies should be written to a requirements.txt
 - Tensorflow
-  - installieren über pip
-  - wir arbeiten mit Tensorflow 1.10 stable (noch ohne GPU)
+  - installation over pip
+  - we use Tensorflow 1.10 stable (use tensorflow-gpu if you have one)
 - Keras
-  - High-Level API für Tensorflow 
-  - wird überall empfohlen, da Tensorflow einen Irrgarten an erweiternden APIs bietet
-  - ansonsten die normalen TF-APIs verwenden
+  - High-Level API for Tensorflow 
+  - recommended everywhere, because of tensoflows horrible API's
 - PyQt
-  - (oder wxPython)
-  - zum Erstellen der GUI
+  - (or wxPython)
+  - for GUI creation
 - Git
-  - schreibt eure IDE-Ordner wie .idea in die .gitignore
-  - für die Features je einen eigenen branch anlegen
+  - write your IDE specific data like .idea in the .gitignore
+  - use a new branch for features
 
 ## TODO
 
@@ -28,6 +27,7 @@
 
 ### Daten zum Trainieren des Modells erstellen/beschaffen
 - Einen der vielen vorgefertigten Datensätze im Internet verwenden.
+- NIST Handprinted Forms and Characters: https://catalog.data.gov/dataset/nist-handprinted-forms-and-characters-nist-special-database-19
 
 ### Daten für das Modell richtig formatieren
 - Was man bekommt ist nicht unbedingt das was das Modell verlangt.
@@ -53,5 +53,5 @@
 - Wo wird mit welcher Technologie gearbeitet?
 
 ## Ressourcen 
-- Lehrreiche Dokumentationen etc. kommen hier hin.
 - colab.research.google.com -> Zum Testen und zur Veranschaulichung mit Jupyter-Notebooks arbeiten (gibt auch GPUs)
+- as reference: https://www.nist.gov/services-resources/software/public-domain-ocr
